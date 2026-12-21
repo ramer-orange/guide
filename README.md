@@ -126,7 +126,7 @@ flowchart LR
 | 分類 | 技術・構成 | バージョン |
 | --- | --- | --- |
 | フロントエンド | Next.js、React、TypeScript | 16.4.6、19.3.0、5.9.3 |
-| バックエンド | Laravel、PHP | 12.73.0、8.3.37 |
+| バックエンド | Laravel、PHP | 12.73.0、8.3.38 |
 | Webサーバー | Nginx | Render用Dockerイメージに同梱 |
 | データベース | PostgreSQL | Renderマネージドデータベース |
 | 添付ファイル | Cloudflare R2 | 非公開バケット |

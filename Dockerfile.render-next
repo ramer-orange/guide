@@ -1,4 +1,4 @@
-FROM node:22.23.4-alpine3.23 AS next-assets
+FROM node:22.23.4-alpine3.24 AS next-assets
 
 WORKDIR /app
 
@@ -14,7 +14,7 @@ ENV NEXT_TELEMETRY_DISABLED=1 \
 
 RUN npm run build
 
-FROM php:8.3.37-fpm-alpine3.23 AS runtime
+FROM php:8.3.38-fpm-alpine3.24 AS runtime
 
 ARG NEXT_PUBLIC_SITE_URL=https://guide-2s9j.onrender.com
 
